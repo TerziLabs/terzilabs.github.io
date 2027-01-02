@@ -105,7 +105,7 @@
 
     <section id="sec-tr" lang="tr">
       <h2>KVKK Aydınlatma Metni ve Gizlilik Politikası (Türkçe)</h2>
-      <p><strong>Sürüm:</strong> 2.0 &bull; <strong>Son Güncelleme:</strong> 24 Aralık 2026</p>
+      <p><strong>Sürüm:</strong> 2.1 &bull; <strong>Son Güncelleme:</strong> 2 Ocak 2027</p>
       <p>
         Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun (<strong>KVKK</strong>) 10. maddesi uyarınca
         hazırlanan <strong>Aydınlatma Metni</strong> ile mağaza kuralları kapsamındaki <strong>Gizlilik Politikası</strong>
@@ -114,9 +114,9 @@
       </p>
       <div class="note">
         <strong>Kısa Özet:</strong> Toybox Blitz’te üyelik veya kendi oyun sunucumuz yoktur; ad, soyad, telefon, GPS konumu,
-        kamera/mikrofon veya rehber verisi toplanmaz. Oyun kaydınız cihazınızda saklanır. İsteğe bağlı oyun istatistikleri
-        (Firebase Analytics) varsayılan olarak <strong>kapalıdır</strong> ve yalnızca 18+ kullanıcıların Ayarlar’dan açıkça
-        açmasıyla çalışır. Türkiye’de ve 18 yaş altı tüm profillerde yalnızca <strong>kişiselleştirilmemiş</strong> reklamlar
+        kamera/mikrofon veya rehber verisi toplanmaz. Oyun kaydınız cihazınızda ve Google Play Games oturumunuz açıksa kendi
+        Google hesabınızda saklanır. İsteğe bağlı oyun istatistikleri (Firebase Analytics) varsayılan olarak
+        <strong>kapalıdır</strong> ve yalnızca 18+ kullanıcıların açıkça izin vermesiyle çalışır. Türkiye’de ve 18 yaş altı tüm profillerde yalnızca <strong>kişiselleştirilmemiş</strong> reklamlar
         gösterilir; 13 yaş altında reklamlar tamamen kapalıdır.
       </div>
 
@@ -128,12 +128,14 @@
         <strong>KVKK Başvuru, Gizlilik ve Destek E-postası:</strong> <a href="mailto:terzilabs@gmail.com">terzilabs@gmail.com</a>
       </div>
 
-      <h2>2. Oyun İlerlemesi, Yerel Kayıt ve Android Yedekleme</h2>
+      <h2>2. Oyun İlerlemesi, Yerel Kayıt ve Bulut Kayıt</h2>
       <p>
         Oyun ilerlemeniz, oyun içi para birimleri, görevler, çıkartmalar, ayarlar ve satın alma doğrulama kayıtları
-        cihazınızda yerel olarak saklanır. Android cihaz yedeklemesi (Android Auto Backup) telefonunuzda açıksa, Android
-        oyun kaydınızın bir kopyasını kendi Google hesabınıza yedekleyebilir ve oyunu yeniden yüklediğinizde geri getirebilir.
-        Geliştirici bu Google yedeklerine erişemez ve bunları görüntüleyemez.
+        cihazınızda yerel olarak saklanır. Uygulamada Android otomatik cihaz yedeklemesi (<code>allowBackup</code>)
+        <strong>kapalıdır</strong>; bu nedenle cihazınızdaki yerel kayıt (yaş grubunuz ve analitik tercihiniz dâhil)
+        Android cihaz yedeğiyle Google’a aktarılmaz. Google Play Games oturumunuz açıksa oyun ilerlemeniz ayrıca isteğe bağlı
+        <strong>Bulut Kayıt</strong> ile kendi Google hesabınıza eşitlenir (yaş grubu ve analitik tercihi buluta yazılmaz;
+        ayrıntılar 3. bölümde). Geliştirici bu bulut kayıtlarına erişemez ve bunları görüntüleyemez.
       </p>
 
       <h2>3. İşlenen Veri Türleri, Amaçları ve Hukuki Dayanakları</h2>
@@ -150,7 +152,8 @@
         <li>
           <strong>Yaş Grubu Doğrulaması (Yalnızca Cihaz İçi):</strong> İlk açılışta reklam ve gizlilik kurallarını doğru
           uygulamak amacıyla seçtiğiniz doğum yılı anında yaş grubuna (<code>age_bracket</code>) dönüştürülür; doğum yılı
-          hiçbir yere kaydedilmez ve hiçbir sunucuya gönderilmez.
+          hiçbir yere kaydedilmez. Yaş grubu yalnızca cihazınızda tutulur; Android cihaz yedeğine ve Bulut Kayıt’a dâhil
+          edilmez, hiçbir sunucuya gönderilmez.
           <br /><em>Amaç:</em> Yaş tabanlı reklam ve gizlilik kısıtlamalarının uygulanması.
           <br /><em>Hukuki Dayanak:</em> <strong>Hukuki yükümlülüğün yerine getirilmesi</strong> (KVKK m.5/2-ç, GDPR m.6/1-c).
         </li>
@@ -177,8 +180,8 @@
         <li>
           <strong>Oyun İstatistikleri ve Denge Analitiği (Google Firebase Analytics — Varsayılan Kapalı):</strong> Bu özellik
           <strong>varsayılan olarak kapalıdır</strong> ve 13 yaş altı ile 13–17 yaş (18 yaş altı) tüm profillerde kilitlidir.
-          Yalnızca <strong>18 yaş ve üzeri</strong> olduğunu belirten ve oyun içi <em>Ayarlar → Oyun İstatistikleri (Analitik)</em>
-          seçeneğini kendi isteğiyle açan oyuncularda; oyun dengesini ve kararlılığını geliştirmek için
+          Yalnızca <strong>18 yaş ve üzeri</strong> olduğunu belirten ve açılıştaki tek seferlik izin sorusunda <em>İzin Ver</em>
+          düğmesine basan veya <em>Ayarlar → Oyun İstatistikleri (Analitik)</em> seçeneğini kendi isteğiyle açan oyuncularda; oyun dengesini ve kararlılığını geliştirmek için
           <strong>Google Firebase Analytics</strong> aracılığıyla takma kimlikli (pseudonymous) oyun içi olaylar (oda/mod
           başlangıç ve bitişi, maç süresi, ulaşılan boss/seviye, seçilen kahraman/silahlar, reklam/satın alma akış sonuçları)
           ve temel uygulama etkileşim verileri işlenir. Ad, e-posta veya hassas kişisel veri toplanmaz. Ayarlar’dan kapattığınızda
@@ -200,12 +203,22 @@
           <br /><em>Hukuki Dayanak:</em> <strong>Hukuki yükümlülüğün yerine getirilmesi</strong> (KVKK m.5/2-ç, GDPR m.6/1-c).
         </li>
         <li>
-          <strong>Başarımlar (Google Play Games Services — İsteğe Bağlı):</strong> Google Play Games entegrasyonu etkin
-          olduğunda ve oyuncu cihazında Play Games oturumu açmışsa veya <em>Çıkartma Defteri</em> ekranındaki
-          <strong>Play Games</strong> düğmesiyle giriş yaparsa; oyuncu kimliği, görünen ad ve açılan çıkartma başarımları
-          Google Play Games profiliyle eşitleme amacıyla işlenir. Giriş yapmak zorunlu değildir; giriş yapılmadan oyun ve
+          <strong>Başarımlar ve Skor Tabloları (Google Play Games Services — İsteğe Bağlı):</strong> Google Play Games
+          oturumunuz cihaz ayarlarınıza göre otomatik açıksa veya <em>Çıkartma Defteri</em> ekranındaki <strong>Play Games</strong>
+          ya da <strong>Skorlar</strong> düğmesiyle giriş yaparsanız; oyuncu kimliği, görünen ad, açılan çıkartma başarımları,
+          en yüksek Zindan öldürme skorunuz ve toplam yenilen kabus sayınız Google Play Games profilinizle eşitleme ve skor
+          tablolarında gösterim amacıyla otomatik olarak gönderilir. Giriş yapmak zorunlu değildir; giriş yapılmadan oyun ve
           yerel Çıkartma Defteri tamamen çevrimdışı çalışır.
-          <br /><em>Amaç:</em> İsteğe bağlı başarım eşitlemesi.
+          <br /><em>Amaç:</em> İsteğe bağlı başarım eşitlemesi ve skor tablosu gösterimi.
+          <br /><em>Hukuki Dayanak:</em> <strong>Sözleşmenin ifası</strong> (KVKK m.5/2-c, GDPR m.6/1-b).
+        </li>
+        <li>
+          <strong>Bulut Kayıt (Google Play Games Kaydedilmiş Oyunlar — Play Games Oturumu Açıksa):</strong> Yaş doğrulaması
+          tamamlandıktan sonra cihazda Play Games oturumu açıksa oyun kaydınız (ilerleme, oyun içi para birimleri, istatistikler
+          ve satın alma belirteçleri <code>processed_tokens</code>) kendi Google hesabınızdaki uygulamaya özel alana otomatik
+          olarak eşitlenir. Yaş grubunuz ve analitik izin tercihiniz bulut kaydına <strong>yazılmaz</strong>. Play Games’te
+          oturum açmazsanız Bulut Kayıt çalışmaz; oyun yerel kayıtla tam olarak oynanır.
+          <br /><em>Amaç:</em> Oyunu yeniden yüklediğinizde veya cihaz değiştirdiğinizde ilerlemenizin geri getirilmesi.
           <br /><em>Hukuki Dayanak:</em> <strong>Sözleşmenin ifası</strong> (KVKK m.5/2-c, GDPR m.6/1-b).
         </li>
         <li>
@@ -214,8 +227,9 @@
           standart HTTP tarih başlığını (<code>Date</code>) okumak üzere GitHub Pages ve yedek olarak Google sunucularına
           hafif bir HTTPS <code>HEAD</code> isteği gönderir. Bu istek ve bu sayfanın görüntülenmesi sırasında sunucu işleticileri
           (GitHub, Google) güvenlik ve bağlantı yönlendirme amacıyla IP adresinizi görebilir; geliştirici bu ağ günlüklerine
-          erişmez ve kayıt tutmaz.
-          <br /><em>Amaç:</em> Günlük ödüllerin saat manipülasyonuna karşı adil çalışması ve politikanın yayımlanması.
+          erişmez ve kayıt tutmaz. Oyun içi posta kutusu da aynı adresten, herkese aynı olan hediye listesini okur; bu istekte
+          oyuncuya ait hiçbir bilgi gönderilmez, hangi hediyeyi aldığınız yalnız kendi kaydınızda durur.
+          <br /><em>Amaç:</em> Günlük ödüllerin saat manipülasyonuna karşı adil çalışması, tüm oyunculara hediye gönderilmesi ve politikanın yayımlanması.
           <br /><em>Hukuki Dayanak:</em> <strong>Meşru menfaat</strong> (KVKK m.5/2-f, GDPR m.6/1-f).
         </li>
       </ul>
@@ -231,7 +245,7 @@
 
       <h2>5. Üçüncü Taraf Hizmetler ve Yurt Dışına Veri Aktarımı</h2>
       <p>
-        Uygulamada reklam, ödeme, isteğe bağlı başarımlar ve yalnızca 18+ kullanıcının açık izniyle çalışan oyun istatistikleri
+        Uygulamada reklam, ödeme, isteğe bağlı başarımlar, skor tabloları ve bulut kayıt ile yalnızca 18+ kullanıcının açık izniyle çalışan oyun istatistikleri
         için <strong>Google LLC (ABD)</strong> (Google AdMob, Google UMP, Google Play Billing, Google Play Games Services,
         Google Firebase Analytics), günlük saat doğrulaması ve bu sayfanın barındırılması için <strong>GitHub, Inc. (ABD)</strong>
         (GitHub Pages) hizmetleri kullanılmaktadır. Bu hizmetler kapsamında işlenen teknik veriler Türkiye ve Avrupa Ekonomik
@@ -251,11 +265,10 @@
 
       <h2>6. Saklama Süreleri ve Verilerin Silinmesi</h2>
       <ul>
-        <li><strong>Cihazdaki Yerel Kayıt:</strong> Uygulama cihazınızda yüklü kaldığı sürece saklanır. Android Ayarlar → Uygulamalar → Toybox Blitz → Depolama → Verileri Temizle yolundan veya oyunu kaldırarak cihazdaki tüm yerel kaydı anında silebilirsiniz.</li>
-        <li><strong>Google Android Yedeği:</strong> Cihaz yedeği açıksa Google Hesabı → Cihaz Yedekleri bölümünden yönetilebilir veya silinebilir (cihaz yedeğini silmek diğer uygulama yedeklerini de etkileyebilir).</li>
+        <li><strong>Cihazdaki Yerel Kayıt:</strong> Uygulama cihazınızda yüklü kaldığı sürece saklanır (Android otomatik cihaz yedeklemesi kapalıdır). Android Ayarlar → Uygulamalar → Toybox Blitz → Depolama → Verileri Temizle yolundan veya oyunu kaldırarak cihazdaki tüm yerel kaydı anında silebilirsiniz.</li>
         <li><strong>Google Firebase Analytics (Yalnızca 18+ Açık İzin Verirse):</strong> Olay verileri Firebase konsol saklama politikası kapsamında en fazla <strong>14 ay</strong> tutulur. Ayarlar’dan analitiği kapattığınızda cihazdaki yerel analitik kimliği ve önbelleği anında sıfırlanır.</li>
         <li><strong>Reklam Kimliği (AAID):</strong> Android Ayarlar → Google → Reklamlar menüsünden reklam kimliğinizi dilediğiniz zaman sıfırlayabilir veya silebilirsiniz.</li>
-        <li><strong>Google Play Games Verileri (İsteğe Bağlı):</strong> Play Games profilinize eşitlenen başarımlarınızı Android’deki <em>Google Play Games</em> uygulaması → Ayarlar → Verileriniz → <em>Play Games hesabını ve verilerini sil</em> (veya yalnızca Toybox Blitz oyun verilerini sil) adımıyla doğrudan silebilirsiniz.</li>
+        <li><strong>Google Play Games Verileri — Başarımlar, Skor Tabloları ve Bulut Kayıt (İsteğe Bağlı):</strong> Play Games profilinize eşitlenen başarımlarınızı, skor tablosu kayıtlarınızı ve Bulut Kayıt verinizi Android’deki <em>Google Play Games</em> uygulaması → Ayarlar → Verileriniz → <em>Play Games hesabını ve verilerini sil</em> (veya yalnızca Toybox Blitz oyun verilerini sil) adımıyla doğrudan silebilirsiniz. Bulut Kayıt verileri siz silene kadar Google hesabınızda kalır; oyunu kaldırmak bulut kaydını silmez. Play Games bulut verisini sildikten sonra cihazda yerel oyun kaydı duruyor ve Play Games oturumu açık kalırsa, sonraki eşitlemede yerel kayıt buluta yeniden yüklenebilir; veriyi tamamen temizlemek için önce cihazdaki yerel uygulama verilerini de temizleyin veya oyunu kaldırın.</li>
         <li><strong>Destek ve Başvuru E-postaları:</strong> Bize e-posta ile ulaştığınızda yazışmalar talebiniz sonuçlandıktan sonra en geç <strong>1 yıl</strong> içinde silinir.</li>
         <li><strong>KVKK Başvuru ve Silme İşlem Kayıtları:</strong> İlgili yönetmelik (Kişisel Verilerin Silinmesi, Yok Edilmesi veya Anonim Hale Getirilmesi Hakkında Yönetmelik m.7) gereği silme/imha işlemlerine ilişkin kayıtlar <strong>3 yıl</strong> saklanır ve süre sonunda imha edilir.</li>
       </ul>
@@ -326,7 +339,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
     <section id="sec-en" lang="en" class="hidden">
       <h2>Privacy Policy &amp; Data Protection Notice (English)</h2>
-      <p><strong>Version:</strong> 2.0 &bull; <strong>Last Updated:</strong> December 24, 2026</p>
+      <p><strong>Version:</strong> 2.1 &bull; <strong>Last Updated:</strong> January 2, 2027</p>
       <p>
         This Privacy Policy and Data Protection Notice explains how <strong>Terzi Labs</strong> handles information for
         the mobile game <strong>Toybox Blitz</strong> (<code>com.terzilabs.toyboxblitz</code>), including disclosures
@@ -334,9 +347,9 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
       </p>
       <div class="note">
         <strong>Summary:</strong> Toybox Blitz has no user accounts and no developer-hosted game server; we do not collect
-        names, emails, phone numbers, GPS location, camera, microphone, or contacts. Game progress is stored on your device.
-        Optional gameplay statistics (Firebase Analytics) are <strong>OFF by default</strong> and can only be opted into by
-        18+ players in Settings. Ads are strictly <strong>non-personalized</strong> in non-UMP regions (such as Türkiye) and
+        names, emails, phone numbers, GPS location, camera, microphone, or contacts. Game progress is stored on your device and,
+        if you are signed in to Google Play Games, in your own Google Account. Optional gameplay statistics (Firebase Analytics)
+        are <strong>OFF by default</strong> and only run if an 18+ player explicitly allows them. Ads are strictly <strong>non-personalized</strong> in non-UMP regions (such as Türkiye) and
         for all under-18 profiles, and completely disabled for under-13 profiles.
       </div>
 
@@ -348,12 +361,14 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
         <strong>Privacy, KVKK &amp; Support Email:</strong> <a href="mailto:terzilabs@gmail.com">terzilabs@gmail.com</a>
       </div>
 
-      <h2>2. Game Progress, Local Storage &amp; Android Backup</h2>
+      <h2>2. Game Progress, Local Storage &amp; Cloud Save</h2>
       <p>
         Your game progress, currencies, quests, stickers, settings, and purchase verification tokens are stored locally on
-        your device. If Android device backup (Android Auto Backup) is enabled on your phone, Android may back up a copy
-        of your save to your Google Account and restore it when you reinstall the game. The developer cannot access or
-        view your Google Account backups.
+        your device. Android Auto Backup (<code>allowBackup</code>) is <strong>disabled</strong> for this app, so local data
+        (including your age bracket and analytics choice) is not uploaded via Android device backups. If you are signed in to
+        Google Play Games, your game progress is optionally synced to your own Google Account through <strong>Cloud Save</strong>
+        (age bracket and analytics choice are never written to the cloud; see Section 3). The developer cannot access or view
+        these cloud saves.
       </p>
 
       <h2>3. Data Categories, Purposes &amp; Legal Bases</h2>
@@ -369,7 +384,8 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
         <li>
           <strong>Age Group Check (On-Device Only):</strong> On first launch, your selected birth year is converted
           immediately into a minimal age bracket (<code>age_bracket</code>) stored locally; your birth year is discarded
-          immediately and never saved or transmitted.
+          immediately and never saved. Your age bracket stays strictly on your device (excluded from Android Auto Backup and
+          Cloud Save) and is never transmitted to any server.
           <br /><em>Purpose:</em> Applying age-appropriate advertising and privacy protections.
           <br /><em>Legal Basis:</em> <strong>Compliance with a legal obligation</strong> (GDPR Art. 6(1)(c), KVKK Art. 5(2)(ç)).
         </li>
@@ -394,7 +410,8 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
         <li>
           <strong>Gameplay Statistics &amp; Balance Analytics (Google Firebase Analytics — OFF by Default):</strong> This
           feature is <strong>disabled by default</strong> and remains locked off for under-13 and 13–17 (under-18) profiles.
-          Solely for players aged <strong>18 or older</strong> who voluntarily opt in via <em>Settings → Game Stats (Analytics)</em>,
+          Solely for players aged <strong>18 or older</strong> who tap <em>Allow</em> in the one-time launch question or
+          voluntarily opt in via <em>Settings → Game Stats (Analytics)</em>,
           Toybox Blitz uses <strong>Google Firebase Analytics</strong> to collect pseudonymous gameplay events (room/mode
           starts and finishes, match duration, bosses/levels reached, hero/weapon picks, ad/purchase flow outcomes) and basic
           app interaction metrics. No names, email addresses, or sensitive personal data are collected. Turning the toggle off
@@ -416,11 +433,22 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
           <br /><em>Legal Basis:</em> <strong>Compliance with a legal obligation</strong> (GDPR Art. 6(1)(c), KVKK Art. 5(2)(ç)).
         </li>
         <li>
-          <strong>Achievements (Google Play Games Services — Optional):</strong> When Play Games integration is enabled
-          and you are signed in or choose to sign in via the <strong>Play Games</strong> button in the <em>Sticker Book</em>,
-          your Play Games player ID, display name, and unlocked sticker achievements are processed to sync achievements with
-          your Google Play Games profile. Sign-in is never required; the game works fully offline without signing in.
-          <br /><em>Purpose:</em> Optional achievement synchronization.
+          <strong>Achievements &amp; Leaderboards (Google Play Games Services — Optional):</strong> When Play Games sign-in
+          is active (including automatic platform sign-in according to your device Play Games settings) or when you sign in
+          via the <strong>Play Games</strong> or <strong>Scores</strong> button in the <em>Sticker Book</em>, your Play Games
+          player ID, display name, unlocked sticker achievements, best Dungeon kill score, and total nightmares defeated are
+          automatically synced/submitted to your Google Play Games profile and leaderboards. Sign-in is never required; the
+          game works fully offline without signing in.
+          <br /><em>Purpose:</em> Optional achievement synchronization and leaderboard display.
+          <br /><em>Legal Basis:</em> <strong>Performance of a contract</strong> (GDPR Art. 6(1)(b), KVKK Art. 5(2)(c)).
+        </li>
+        <li>
+          <strong>Cloud Save (Google Play Games Saved Games — When Signed In to Play Games):</strong> After the age check, if
+          you are signed in to Play Games on your device, your save (progress, currencies, statistics, and purchase tokens
+          <code>processed_tokens</code>) is synced automatically to an app-specific area of your own Google Account. Your age
+          bracket and analytics choice are <strong>never written</strong> to the cloud save. If you are not signed in to Play
+          Games, Cloud Save stays off and the game runs fully on the local save.
+          <br /><em>Purpose:</em> Restoring your progress after reinstalling the game or changing devices.
           <br /><em>Legal Basis:</em> <strong>Performance of a contract</strong> (GDPR Art. 6(1)(b), KVKK Art. 5(2)(c)).
         </li>
         <li>
@@ -428,8 +456,9 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
           check is completed, the game sends a lightweight background HTTPS <code>HEAD</code> request to GitHub Pages and,
           as a fallback, Google solely to read the standard HTTP <code>Date</code> header for fair daily rewards. During this
           request and when you open this page, hosting providers (GitHub, Google) may receive your IP address for routing and
-          security; the developer does not collect or store those logs.
-          <br /><em>Purpose:</em> Preventing date manipulation for daily rewards and hosting this policy.
+          security; the developer does not collect or store those logs. The in-game mailbox reads a gift list, identical for
+          everyone, from the same address; no player information is sent, and which gift you took is kept only in your own save.
+          <br /><em>Purpose:</em> Preventing date manipulation for daily rewards, sending gifts to all players and hosting this policy.
           <br /><em>Legal Basis:</em> <strong>Legitimate interests</strong> (GDPR Art. 6(1)(f), KVKK Art. 5(2)(f)).
         </li>
       </ul>
@@ -463,11 +492,10 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
       <h2>6. Retention Periods &amp; How to Delete Your Data</h2>
       <ul>
-        <li><strong>On-Device Save:</strong> Retained on your device until you clear the app’s storage (Android Settings → Apps → Toybox Blitz → Storage → Clear Data) or uninstall the app.</li>
-        <li><strong>Google Android Backup:</strong> If enabled, backups can be managed or deleted in your Google Account device backup settings (deleting a device backup may affect other apps on that device).</li>
+        <li><strong>On-Device Save:</strong> Retained on your device until you clear the app’s storage (Android Settings → Apps → Toybox Blitz → Storage → Clear Data) or uninstall the app (Android Auto Backup is disabled).</li>
         <li><strong>Google Firebase Analytics (18+ Opt-In Only):</strong> Retained up to <strong>14 months</strong> under Firebase retention settings. Turning analytics off in Settings immediately resets the local analytics ID and cache.</li>
         <li><strong>Advertising ID (AAID):</strong> Reset or delete anytime in Android Settings → Google → Ads.</li>
-        <li><strong>Google Play Games Data (Optional):</strong> Manage or delete Toybox Blitz Play Games data or your Play Games profile directly in the <em>Google Play Games</em> app → Settings → Your data → <em>Delete Play Games account &amp; data</em>.</li>
+        <li><strong>Google Play Games Data — Achievements, Leaderboards &amp; Cloud Save (Optional):</strong> Manage or delete Toybox Blitz Play Games data (achievements, leaderboard scores, and Cloud Save) or your Play Games profile directly in the <em>Google Play Games</em> app → Settings → Your data → <em>Delete Play Games account &amp; data</em>. Cloud Save data stays in your Google Account until you delete it; uninstalling the game does not remove it. If you delete Cloud Save while a local save remains on your device and Play Games stays signed in, the next sync may re-upload the local save; to clear everything completely, also clear the app’s local storage or uninstall the game first.</li>
         <li><strong>Support &amp; Privacy Emails:</strong> Deleted within <strong>1 year</strong> after your request is resolved.</li>
         <li><strong>Data Deletion Audit Logs:</strong> Logs documenting completion of formal deletion requests are retained for <strong>3 years</strong> as required under Turkish KVKK Deletion Regulation Art. 7, then destroyed.</li>
       </ul>
